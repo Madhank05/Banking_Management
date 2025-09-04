@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student registration</title>
+    <link rel="stylesheet" href="new.css">
+</head>
+<body>
+    
+       <div class="container"> <Center> <h1>New Account Registration</h1></Center> 
+        <form action="/createAccount" method="post"> 
+            <label for="accno">Account number :</label>
+            <input type="number" id="accno" name="accno" required>
+            <label for="accname">Account Holder Name :</label>
+            <input type="text" id="accholname" name="accname" required>
+            <label for="balance">Intial Deposit :</label>
+            <input type="number" id="inidep" name="balance" required min="500" placeholder="Enter minimum 500">
+           
+            <label for="acctype">Account Type : </label>
+            <select name="acctype" id="acctype">
+                <option value="Savings">Savings</option>
+                 <option value="Current">Current</option>
+                  <option value="Salary">Salary</option>
+                  <option value="Fixed">Fixed</option>
+                
+            </select>
+          <div>  <button type="submit" id="sub">Submit</button>
+            <button type="reset" id="res">Reset</button> 
+        <button class="back-button"><a href="basic.html">Back</a>
+    </button> </div>
+        </form>
+</div>
+
+</body>
+</html>

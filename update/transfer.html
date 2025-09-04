@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Deposit</title>
+
+  <link rel="stylesheet" href="with.css" />
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Transfer money</h1>
+
+
+<form method="POST" action="/transfer">
+  <label for="fromAcc">From Account Number:</label>
+  <input name="fromAcc" id="fromAcc" type="number" required />
+
+  <label for="toAcc">To Account Number:</label>
+  <input name="toAcc" id="toAcc" type="number" required />
+
+  <label for="amount">Enter amount:</label>
+  <input name="amount" id="amount" type="number" required min="0"/>
+
+  <button type="submit">Transfer</button>
+</form>
+
+
+
+
+    <a href="../basic.html" class="back-btn">Back</a>
+
+  </div>
+
+</body>
+
+</html>

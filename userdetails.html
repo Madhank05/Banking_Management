@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add User Details</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #fceabb, #f8b500);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .form-container {
+      background-color: #fffdf3;
+      padding: 40px 50px;
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(248, 181, 0, 0.3);
+      width: 420px;
+      transition: all 0.3s ease;
+    }
+
+    .form-container:hover {
+      box-shadow: 0 14px 35px rgba(248, 181, 0, 0.5);
+      transform: translateY(-3px);
+    }
+
+    h2 {
+      text-align: center;
+      color: #c98200;
+      margin-bottom: 25px;
+      font-size: 26px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 18px;
+      border: 2px solid #ffe2a0;
+      border-radius: 12px;
+      background-color: #fffbe8;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    input:focus, select:focus {
+      border-color: #f8b500;
+      outline: none;
+      background-color: #fff4d0;
+      box-shadow: 0 0 8px rgba(248, 181, 0, 0.4);
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #f8b500, #ffdf6b);
+      border: none;
+      border-radius: 14px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #5e4200;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+      box-shadow: 0 8px 20px rgba(248, 181, 0, 0.3);
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #ffd96a, #ffe59e);
+      transform: translateY(-2px);
+    }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 16px;
+      color: #c98200;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover {
+      color: #a56f00;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Add User Details</h2>
+    <form action="/add-details" method="POST">
+      <input type="number" name="accno" placeholder="Account Number" required />
+      <input type="text" name="fname" placeholder="Full Name" required />
+      <input type="date" name="dob" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <input type="tel" name="phone" placeholder="Phone Number" required />
+      <input type="text" name="Address" placeholder="Address" required />
+      <select name="gender" required>
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+      </select>
+      <button type="submit">Submit</button>
+    </form>
+    <a href="/basic.html" class="back-link">⟵ Back to Home</a>
+  </div>
+</body>
+</html>

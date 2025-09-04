@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add Beneficiary</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #e0c3fc, #8ec5fc);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .form-container {
+      background-color: #ffffff;
+      padding: 40px 50px;
+      border-radius: 20px;
+      box-shadow: 0 12px 30px rgba(140, 100, 255, 0.2);
+      width: 420px;
+      transition: all 0.3s ease;
+    }
+
+    .form-container:hover {
+      box-shadow: 0 18px 40px rgba(140, 100, 255, 0.35);
+      transform: translateY(-4px);
+    }
+
+    h2 {
+      text-align: center;
+      color: #5f3dc4;
+      margin-bottom: 25px;
+      font-size: 26px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 18px;
+      border: 2px solid #d0c3f7;
+      border-radius: 12px;
+      background-color: #f8f6ff;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    input:focus, select:focus {
+      border-color: #8a63ec;
+      outline: none;
+      background-color: #f0edff;
+      box-shadow: 0 0 8px rgba(138, 99, 236, 0.3);
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #8e9efd, #c3e0f6);
+      border: none;
+      border-radius: 14px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #2c2564;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+      box-shadow: 0 8px 20px rgba(99, 106, 255, 0.2);
+    }
+
+    button:hover {
+      background: linear-gradient(135deg, #a0b4ff, #d6ebfd);
+      transform: translateY(-2px);
+    }
+
+    .back-link {
+      display: block;
+      text-align: center;
+      margin-top: 16px;
+      color: #5f3dc4;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.2s ease;
+    }
+
+    .back-link:hover {
+      color: #3c2a9c;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Add Beneficiary</h2>
+    <form action="/add-beneficiary" method="POST">
+      <input type="number" name="accno" placeholder="Your Account Number" required />
+      <input type="number" name="beniaccno" placeholder="Beneficiary Account Number" required />
+      <input type="text" name="beniname" placeholder="Beneficiary Name" required />
+      <input type="text" name="relation" placeholder="Relation (e.g., Friend, Family)" required />
+      <button type="submit">Add Beneficiary</button>
+    </form>
+    <a href="/basic.html" class="back-link">⟵ Back to Home</a>
+  </div>
+</body>
+</html>

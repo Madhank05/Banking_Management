@@ -1,0 +1,142 @@
+/* updated-search.css */
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #f9f7f7, #e0eafc);
+  color: #333;
+}
+
+a {
+  display: inline-block;
+  margin: 20px;
+  text-decoration: none;
+  color: #fff;
+  background-color: #ff5f6d;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+a:hover {
+  background-color: #ff1e40;
+}
+
+.container {
+  max-width: 900px;
+  margin: 40px auto 0 auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* You can wrap your content inside <div class="container"> to apply this */
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+input, select, button {
+  padding: 12px 15px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  max-width: 300px;
+  width: 100%;
+  margin: 0 auto 15px auto;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: #43cea2;
+  outline: none;
+  box-shadow: 0 0 8px rgba(67, 206, 162, 0.5);
+}
+
+button {
+  background-color: #ff5f6d;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  max-width: 150px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff1e40;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  margin-top: 30px;
+}
+
+thead {
+  background: linear-gradient(to right, #43cea2, #185a9d);
+  color: #ffffff;
+}
+
+th, td {
+  padding: 16px 20px;
+  text-align: left;
+}
+
+tbody tr {
+  background-color: #f9f9f9;
+  transition: background-color 0.3s ease;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #eef1f7;
+}
+
+tbody tr:hover {
+  background-color: #d4ebf2;
+}
+
+/* Responsive Table for smaller screens */
+
+@media (max-width: 600px) {
+  table thead {
+    display: none;
+  }
+
+  table, tbody, tr, td {
+    display: block;
+    width: 100%;
+  }
+
+  tr {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+
+  td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    width: 45%;
+    font-weight: bold;
+    text-align: left;
+  }
+}
